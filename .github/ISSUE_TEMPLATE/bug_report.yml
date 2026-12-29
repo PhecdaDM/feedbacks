@@ -56,7 +56,7 @@ body:
     attributes:
       label: Performance report (optional)
       description: |
-        In the app open its **Performance & Feedback** window, click **Copy for GitHub Issue**, and
+        In the app open its **Performance & Feedback** window (for Image Video MLX: gear icon → Feedback & legal → Performance & Feedback…), click **Copy for GitHub Issue**, and
         paste the copied Markdown here. The report stays local until you paste it.
       render: markdown
   - type: checkboxes

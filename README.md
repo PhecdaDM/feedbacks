@@ -5,8 +5,8 @@ Public feedback, bug reports, feature requests, and performance reports for **al
 
 ## Share a performance report
 
-1. In the app, open its **Performance & Feedback** window (for Image Video MLX: **Advanced → Performance &
-   Feedback…**, also available from the Models panel).
+1. In the app, open its **Performance & Feedback** window (for Image Video MLX: click the **gear icon** in
+   the sidebar header, or press ⌘,), then open **Feedback & legal → Performance & Feedback…**).
 2. Click **Copy for GitHub Issue**. The app copies a Markdown report containing your machine specs, app
    version, selected settings, generation timings and memory use.
 3. Click **New issue** here, choose **Performance report** (or **Bug report**), and select the application in
