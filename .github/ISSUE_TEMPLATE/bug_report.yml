@@ -6,11 +6,27 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Image Video MLX.
+        Thanks for helping improve our apps.
 
         **Privacy:** Do not paste prompts, personal file names/paths, photos/videos, or other personal
         information. Performance reports copied from the app contain only machine specs, settings,
         timings, and memory use.
+  - type: dropdown
+    id: application
+    attributes:
+      label: Application
+      description: Which app is this about?
+      options:
+        - Image Video MLX
+        - Other PhecdaDM app (please name it below)
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Shown in Help → About or the app's Performance & Feedback window.
+      placeholder: "e.g. 0.2.21"
   - type: textarea
     id: what-happened
     attributes:
@@ -25,7 +41,7 @@ body:
       label: Steps to reproduce
       description: What were you doing when it happened?
       placeholder: |
-        1. Mode: Image / Video / Upscale
+        1. Mode / feature: ...
         2. Settings: ...
         3. Clicked ...
     validations:
@@ -35,18 +51,12 @@ body:
     attributes:
       label: Expected behavior
       description: What did you expect to happen instead?
-  - type: input
-    id: app-version
-    attributes:
-      label: App version
-      description: Shown in Help → About or Advanced → Performance & Feedback.
-      placeholder: "e.g. 0.2.21"
   - type: textarea
     id: performance-report
     attributes:
       label: Performance report (optional)
       description: |
-        In the app open **Advanced → Performance & Feedback…**, click **Copy for GitHub Issue**, and
+        In the app open its **Performance & Feedback** window, click **Copy for GitHub Issue**, and
         paste the copied Markdown here. The report stays local until you paste it.
       render: markdown
   - type: checkboxes

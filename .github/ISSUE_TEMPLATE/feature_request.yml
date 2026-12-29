@@ -1,5 +1,5 @@
 name: Feature request / feedback
-description: Suggest an improvement or share general feedback about Image Video MLX
+description: Suggest an improvement or share general feedback about a PhecdaDM app
 title: "[Feature] "
 labels: ["enhancement"]
 body:
@@ -9,18 +9,28 @@ body:
         General feedback and feature ideas are welcome. Please don't include prompts, personal file
         names/paths, images/videos, or other personal information unless you intentionally want to share
         them.
+  - type: dropdown
+    id: application
+    attributes:
+      label: Application
+      description: Which app is this about?
+      options:
+        - Image Video MLX
+        - Other PhecdaDM app (please name it below)
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:
       label: Idea or feedback
-      description: What would make Image Video MLX better for you?
+      description: What would make the app better for you?
     validations:
       required: true
   - type: textarea
     id: use-case
     attributes:
       label: Use case
-      description: What are you trying to do? Which mode (Image / Video / Upscale) and machine are you using?
+      description: What are you trying to do? Which mode / feature and machine are you using?
   - type: textarea
     id: alternatives
     attributes:

@@ -9,9 +9,19 @@ body:
         Thanks for sharing your results! Performance reports copied from the app contain only machine
         specs, app version, settings, timings, and memory use — no prompt text, file paths, or media.
 
-        **How to copy:** In Image Video MLX open **Advanced → Performance & Feedback…**, click
-        **Copy for GitHub Issue**, and paste the report below. You can also click **Save JSON…** and
-        attach the saved `.json` file. Nothing is uploaded automatically.
+        **How to copy:** In the app open its **Performance & Feedback** window, click **Copy for GitHub
+        Issue**, and paste the report below. You can also click **Save JSON…** and attach the saved
+        `.json` file. Nothing is uploaded automatically.
+  - type: dropdown
+    id: application
+    attributes:
+      label: Application
+      description: Which app is this about?
+      options:
+        - Image Video MLX
+        - Other PhecdaDM app (please name it below)
+    validations:
+      required: true
   - type: textarea
     id: summary
     attributes:
