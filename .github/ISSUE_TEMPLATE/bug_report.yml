@@ -1,0 +1,58 @@
+name: Bug report
+description: Report a crash, error, or something that does not work as expected
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Image Video MLX.
+
+        **Privacy:** Do not paste prompts, personal file names/paths, photos/videos, or other personal
+        information. Performance reports copied from the app contain only machine specs, settings,
+        timings, and memory use.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong? Include any error message shown in the app.
+      placeholder: Steps, error text, or a short description...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What were you doing when it happened?
+      placeholder: |
+        1. Mode: Image / Video / Upscale
+        2. Settings: ...
+        3. Clicked ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Shown in Help → About or Advanced → Performance & Feedback.
+      placeholder: "e.g. 0.2.21"
+  - type: textarea
+    id: performance-report
+    attributes:
+      label: Performance report (optional)
+      description: |
+        In the app open **Advanced → Performance & Feedback…**, click **Copy for GitHub Issue**, and
+        paste the copied Markdown here. The report stays local until you paste it.
+      render: markdown
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed prompts, personal file names/paths, media, and other personal information from this report.
+          required: true

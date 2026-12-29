@@ -1,0 +1,37 @@
+name: Performance report
+description: Share generation time and memory results for a machine, model, or setting
+title: "[Performance] "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your results! Performance reports copied from the app contain only machine
+        specs, app version, settings, timings, and memory use — no prompt text, file paths, or media.
+
+        **How to copy:** In Image Video MLX open **Advanced → Performance & Feedback…**, click
+        **Copy for GitHub Issue**, and paste the report below. You can also click **Save JSON…** and
+        attach the saved `.json` file. Nothing is uploaded automatically.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What were you testing? Did it complete or fail? Any observations (faster/slower than expected, memory pressure, etc.)?
+      placeholder: "e.g. 5 s 1 MP video on M5 Max 36 GB; finished in ..., memory ..., quality notes ..."
+    validations:
+      required: true
+  - type: textarea
+    id: performance-report
+    attributes:
+      label: Pasted performance report
+      description: Paste the Markdown copied with the app's "Copy for GitHub Issue" button (or attach a saved JSON file).
+      render: markdown
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed prompts, personal file names/paths, media, and other personal information from this report.
+          required: true
